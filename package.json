@@ -23,13 +23,13 @@
     "@nuxt/ui": "^2.22.3",
     "@nuxtjs/critters": "^0.10.1",
     "@nuxtjs/plausible": "^4.1.0",
-    "@playwright/test": "1.65.1",
-    "@vueuse/nuxt": "^15.0.0",
+    "@playwright/test": "1.66.1",
+    "@vueuse/nuxt": "^15.1.0",
     "nuxt": "^4.7.0",
     "purgecss": "^8.0.0",
     "purgecss-from-html": "^8.0.0",
     "ufo": "^1.6.4",
-    "vue-tsc": "3.3.11"
+    "vue-tsc": "3.4.5"
   },
   "devDependencies": {
     "typescript": "^6.0.3"
@@ -37,12 +37,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^24.22.3",
+      "version": "^24.24.0",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.21.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   }
