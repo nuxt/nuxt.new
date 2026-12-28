@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@iconify-json/ph": "^1.2.2",
-    "@iconify-json/simple-icons": "^1.2.96",
+    "@iconify-json/simple-icons": "^1.2.107",
     "@nuxt/devtools": "^3.2.4",
     "@nuxt/eslint": "^1.15.2",
     "@nuxt/fonts": "^0.14.0",
@@ -23,13 +23,13 @@
     "@nuxt/ui": "^2.22.3",
     "@nuxtjs/critters": "^0.10.1",
     "@nuxtjs/plausible": "^4.1.0",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@vueuse/nuxt": "^15.0.0",
     "nuxt": "^4.7.0",
     "purgecss": "^8.0.0",
     "purgecss-from-html": "^8.0.0",
     "ufo": "^1.6.4",
-    "vue-tsc": "3.3.11"
+    "vue-tsc": "3.3.14"
   },
   "devDependencies": {
     "typescript": "^6.0.3"
